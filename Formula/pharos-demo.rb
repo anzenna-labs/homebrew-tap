@@ -2,8 +2,8 @@ class PharosDemo < Formula
   desc "Anzenna AI DLP endpoint agent with a local insights sink (demo, no portal)"
   homepage "https://anzenna.ai/"
   # PHAROS_DEMO_PIN_BEGIN — managed by .github/workflows/update-formula.yml
-  version "v0.217.6.3-0.20261102172930-977e20b2f41d"
-  sha256 "a2a2fca6ec60ccc2343dd95040cf9c63fe3b1efd09255650bb15c7c7e33a2baa"
+  version "v0.224.1-0.20261214185839-20ad13330228"
+  sha256 "20beb840e0296a8816162cd0df051e4ded78838f2d28b48e90cdb396f7a57766"
   # PHAROS_DEMO_PIN_END
   # Versioned, immutable artifact URL: the portal serves the exact bytes
   # this version's manifest recorded, so the sha256 above stays valid
